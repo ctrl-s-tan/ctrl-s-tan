@@ -3,7 +3,7 @@
 # 🐰 Hi there! I'm Samantha Tan 🌸
 
 Welcome to my little corner of GitHub! ✨  
-I'm a **20-year-old IT student** who loves **graphic design, illustration, and multimedia arts** 🎨💻
+I'm a **21-year-old IT student** who loves **graphic design, illustration, and multimedia arts** 🎨💻
 
 ---
 
@@ -11,9 +11,8 @@ I'm a **20-year-old IT student** who loves **graphic design, illustration, and m
 
 - 🎓 Currently pursuing **Bachelor of Science in Information Technology**
 - 📍 From **Philippines**
-- 💡 Passionate about creative projects, clean code, and colorful designs
-- ✍️ I love writing poetry and creating stories through tech + art
-- 🌱 Always learning new things (every day is a school day! 📘)
+- 💡 Passionate about creative projects, clean code, and exploring designs
+- 🌱 Always learning new things
 
 ---
 
@@ -25,19 +24,6 @@ I'm a **20-year-old IT student** who loves **graphic design, illustration, and m
 | JavaScript | Photoshop |
 | Python | Graphic Design |
 | Git & GitHub | UI/UX Basics |
-
----
-
-## 📌 Projects
-
-✨ *Check out some fun stuff I’ve worked on!*  
-You’ll find web projects, art portfolios, and more!
-
-✔️ **portfolio-site** – My creative showcase 💼  
-✔️ **cute-todo-app** – A fun task list with flair 📝  
-✔️ **poetry-generator** – A mini random poem maker 💐
-
-(Click the project links above to explore! 👀)
 
 ---
 
